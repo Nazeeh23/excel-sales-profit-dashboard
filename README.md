@@ -4,7 +4,7 @@
 Leadership needed clear visibility into retail sales and profitability across regions, product categories, and customer segments. This interactive Excel dashboard answers which areas drive total revenue and profit, where margins are lagging, and how performance trends across the year so managers can focus efforts on the highest-return segments.
 
 ## 2. Dashboard Preview
-![Executive Dashboard Preview](Dashboard_Preview.png)
+![Executive Dashboard Preview](Dashboard%20Preview.png)
 
 ## 3. Key Insights
 * **Top-Line Performance & Regional Leader:** The business generated **$2,296,195.59** in total sales and **$286,241.42** in profit (**12.47%** overall margin) across **9,977** orders. The **West** region leads both volume and efficiency with **$725,255.64** in sales and **$108,329.81** in profit (**14.94%** margin), while **Central** posts the lowest regional margin at **7.92%** (**$39,655.88** profit on **$500,782.85** sales).
